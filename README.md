@@ -138,7 +138,7 @@ npm run dev
 
 Open the local URL displayed in the terminal, usually:
 
-http://localhost:5173/
+https://haven-hostel-management.vercel.app/
 
 ## 🎯 Objective
 
